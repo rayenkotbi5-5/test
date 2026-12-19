@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبتي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#home" class="logo" id="logo"></a>
+            <nav class="nav" aria-label="القائمة الرئيسية">
+                <a href="#home" id="navHome">الرئيسية</a>
+                <a href="#books" id="navBooks">الكتب</a>
+                <a href="#about" id="navAbout">حول</a>
+                <button id="themeToggle" class="theme-btn" type="button" aria-label="تبديل الوضع الليلي">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2 id="heroTitle"></h2>
+            <p id="heroSubtitle"></p>
+            <div class="search-box">
+                <input type="search" id="searchInput" aria-label="بحث">
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="books" class="books-section">
+            <div class="container">
+                <h2 class="section-title" id="booksTitle"></h2>
+                <div class="filter-bar" id="filterBar"></div>
+                <div id="booksGrid" class="books-grid"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section" hidden>
+            <div class="container about-inner">
+                <h2 class="section-title" id="aboutTitle"></h2>
+                <p id="aboutText"></p>
+            </div>
+        </section>
+    </main>
+
+    <div id="readerModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle"></h3>
+                <button id="closeModal" class="close-btn" type="button" aria-label="إغلاق">✕</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalFile" class="modal-file"></div>
+                <div id="modalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <nav id="footerLinks" class="footer-links" aria-label="روابط"></nav>
+            <p id="footerText"></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
